@@ -3,9 +3,9 @@
 Types of goals based on the Sustainable Development Goals classification.
 
 Example:
-SDG 5  - Gender equality - Ending female genital mutilations
-SDG 15 - Life on land - Animal Well-Being
+* SDG 5  - Gender equality - Ending female genital mutilations
+* SDG 15 - Life on land - Animal Well-Being
 
 
 Communication style: Direct - Indirect
-Communication 
+Communication support: Braille - Writing [mail/email/...] - Video - ...
