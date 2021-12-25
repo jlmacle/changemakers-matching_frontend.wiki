@@ -6,7 +6,8 @@ Offer of help can be done via:
 * Knowledge
 
 
-Example:
-* Knowledge
-> Increase of
-> > Software
+Example of help offered:
+Increase in free software knowledge by producing a tutorial.
+
+* Knowledge - Increase of - Software [ free ] 
+Output: tutorial
