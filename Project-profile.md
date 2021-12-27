@@ -4,6 +4,7 @@
 
 **Ending Female Genital Mutilations**
 
+* Mission statement: To contribute to ending female genital mutilations throughout the world.
 * Location: France
 * Languages spoken: French, English
 
