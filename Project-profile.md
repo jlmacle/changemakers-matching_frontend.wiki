@@ -7,5 +7,4 @@
 * Mission statement: To contribute to ending female genital mutilations throughout the world.
 * Location: France
 * Languages spoken: French, English
-* SDG Goals: SDG5
-
+* SDG Goals: SDG 5, Gender Equality [Ending female genital mutilations]
