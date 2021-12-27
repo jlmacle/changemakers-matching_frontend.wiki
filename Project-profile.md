@@ -2,7 +2,7 @@
 
 **<u>Example<u>**:
 
-**Ending Female Genital Mutilations**
+Project name: **Ending Female Genital Mutilations**
 
 * Mission statement: To contribute to ending female genital mutilations throughout the world.
 * Location: France
