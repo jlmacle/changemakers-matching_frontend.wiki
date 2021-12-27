@@ -9,4 +9,4 @@ Offer of help can be done via:
 Example of help offered:
 Increase in free software knowledge by producing a tutorial.
 
-* Knowledge [ tutorial creation [Inkscape] ]
+* Knowledge [ tutorial creation [Inkscape] ; level: beginner]
