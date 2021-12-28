@@ -8,6 +8,6 @@ Example:
    - SDG 5, Gender equality [Ending female genital mutilation]
 * Help offered matching a [project need](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-project-need):
    - Knowledge, Tutorial production [Inkscape], Level: beginner
-* [Available communication support](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-support-types):  Writing [email]
-* Remarks: [ Prefered communication support: email for emotional comfort ]
+* [Available communication channel](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-support-types):  Writing [email]
+* Remarks: [ Prefered communication channel ]
 * Link to portfolio
