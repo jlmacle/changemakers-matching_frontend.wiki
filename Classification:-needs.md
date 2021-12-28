@@ -9,13 +9,13 @@ In progress: needs classification
 * Administration
    - Human resources
    - Payroll
-   - ...
-* Communication
-   - Social networks
-   - ...
+   - ... 
 * Maintenance
    - Office cleaning
    - IT support
    - Gardening
    - ...
-
+* Communication
+   - Social networks
+   - ...
+* Research and development
