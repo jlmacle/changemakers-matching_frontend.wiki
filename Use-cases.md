@@ -4,3 +4,8 @@ As a project owner, I would like to:
 * Add my project to the projects list
 * Define needs for my project
 
+As a project contributor, I would like to:
+* Define the languages I can communicate in
+* Search projects by SDG Goal
+* Refine projects by communication style, support, languages spoken 
+
