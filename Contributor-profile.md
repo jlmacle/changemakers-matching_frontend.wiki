@@ -9,5 +9,5 @@ Example:
 * Help offered matching a [project need](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Project-need):
    - Knowledge, Tutorial production [Inkscape], Level: beginner
 * [Available communication support](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-support-types):  Writing [email]
-* Remarks: [ Prefered communication support: Email for emotional comfort ]
+* Remarks: [ Prefered communication support: email for emotional comfort ]
 * Link to portfolio
