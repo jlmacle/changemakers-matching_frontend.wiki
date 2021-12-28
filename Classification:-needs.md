@@ -7,9 +7,14 @@ Increase in Inkscape knowledge by producing a tutorial.
 
 In progress: needs classification
 * Administration
+   - Human resources
+   - Payroll
+   - ...
 * Communication
+   - Social networks
+   - ...
 * Maintenance
    - Office cleaning
    - IT support
-   - ....
+   - ...
 * Gardening
