@@ -8,3 +8,4 @@ Project name: **Ending Female Genital Mutilations**
 * Location: France
 * Languages spoken: French, English
 * SDG Goals: SDG 5, Gender Equality [Ending female genital mutilations]
+* [List of needs](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Project-need)
