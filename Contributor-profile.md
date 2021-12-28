@@ -10,3 +10,4 @@ Example:
    - Knowledge, Tutorial production [Inkscape], Level: beginner
 * [Available communication support](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-support-types):  Writing [email]
 * Remarks: [ Prefered communication support: Email]
+* Link to portfolio
