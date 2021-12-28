@@ -6,6 +6,7 @@ As a project owner, I would like to:
 
 As a project contributor, I would like to:
 * Define the languages I can communicate in
+* Define the projet needs I can help answer
 * Search projects by SDG Goal
 * Refine projects by communication style, support, languages spoken 
 
