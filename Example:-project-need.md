@@ -4,4 +4,4 @@
 
 [Project name](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-project-profile): **Ending Female Genital Mutilations**
 * Need: Knowledge, Tutorial production [ Inkscape ], Level: beginner
-* List of [potential contributors volunteering](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-contributor-profile) to match the need.
+* List of [potential contributors volunteering](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-contributor-profile) to match the need : [ [contributor 1](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-contributor-profile)] 
