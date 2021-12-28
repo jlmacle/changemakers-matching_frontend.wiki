@@ -2,5 +2,5 @@
 
 **<u>Example</u>**:
 
-Project name: **Ending Female Genital Mutilations**
+[Project name](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Project-profile): **Ending Female Genital Mutilations**
 * Need: Knowledge, Tutorial production [ Inkscape ], Level: beginner
