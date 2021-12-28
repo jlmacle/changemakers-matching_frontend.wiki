@@ -8,3 +8,4 @@
    - Knowledge, Tutorial production [Inkscape], Level: beginner
 * Prefered communication style: Indirect
 * Available communication support: Braille - Writing [mail/email/...] - Video - ...
+* Remarks
