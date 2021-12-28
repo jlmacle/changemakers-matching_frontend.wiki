@@ -2,7 +2,7 @@
 
 * Types of SDG goals the contributor would like to support
    - SDG 5, Gender equality [Ending female genital mutilation]
-* Help offered:
-   - Knowledge, Tutorial production [Free Software], Level: beginner
+* Help offered matching a [project need](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Project-need):
+   - Knowledge, Tutorial production [Inkscape], Level: beginner
 * Prefered communication style: Indirect
 * Available communication support: Braille - Writing [mail/email/...] - Video - ...
