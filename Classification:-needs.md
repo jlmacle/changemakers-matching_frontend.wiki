@@ -9,5 +9,7 @@ In progress: needs classification
 * Administration
 * Communication
 * Maintenance
-* IT support
+   - Office cleaning
+   - IT support
+   - ....
 * Gardening
