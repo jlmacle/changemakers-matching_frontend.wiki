@@ -4,6 +4,7 @@ Offer of help can be done via:
 * Goods
 * Services
 * Knowledge
+* ...
 
 
 Example of help offered:
