@@ -1,4 +1,4 @@
-[SDG Goals](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-SDG-goals)*** Draft ***
+*** Draft ***
 
 **<u>Example<u>**:
 
