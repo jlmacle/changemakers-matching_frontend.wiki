@@ -16,5 +16,6 @@ In progress: needs classification
 * Maintenance
    - Office cleaning
    - IT support
+   - Gardening
    - ...
-* Gardening
+
