@@ -6,6 +6,5 @@
    - SDG 5, Gender equality [Ending female genital mutilation]
 * Help offered matching a [project need](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Project-need):
    - Knowledge, Tutorial production [Inkscape], Level: beginner
-* Prefered communication style: Indirect
 * Available communication support: Braille - Writing [mail/email/...] - Video - ...
-* Remarks
+* Remarks: [ Prefered communication style: Indirect ]
