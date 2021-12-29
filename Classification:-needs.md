@@ -9,6 +9,7 @@ In progress: needs classification
 * Administration
    - Human resources
    - Payroll
+   - Training
    - ... 
 * Maintenance
    - Office cleaning
