@@ -18,5 +18,6 @@ In progress: needs classification
 * Communication
    - Social networks
    - ...
-* Research and development
 * Sales
+* Research and development
+
