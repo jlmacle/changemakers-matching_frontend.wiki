@@ -14,7 +14,7 @@ In progress: needs classification
    - Social networks
    - ...
 * Training [Direct/Indirect]
-* Indoor Maintenance
+* Indoor maintenance
    - Office cleaning
    - IT support
    - ...
