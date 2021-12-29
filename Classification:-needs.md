@@ -32,7 +32,9 @@ In progress: needs classification
    - Social networks
    - Website
    - ...
-* Training [Direct/Indirect]
+* Training 
+  - Direct
+  - Indirect
 * Indoor maintenance
    - Office cleaning
    - IT support
