@@ -14,13 +14,13 @@ In progress: needs classification
 <u>Help to individuals</u>:
 * Administration
 * Communication
-* Training
 * Indoor maintenance
 * Outdoor maintenance
 * Gardening
 * Animal care
-* Transportation
+* Training
 * Purchases
+* Transportation
 * Legal
 
 
