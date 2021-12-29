@@ -9,10 +9,7 @@ Increase in Inkscape knowledge by producing a tutorial.
 In progress: needs classification
 * Administration
    - Human resources
-   - Payroll
-   - Training [Direct/Indirect]
-   - Purchases
-   - ... 
+   - Payroll  
 * Maintenance
    - Office cleaning
    - IT support
@@ -21,8 +18,9 @@ In progress: needs classification
 * Communication
    - Social networks
    - ...
+* Training [Direct/Indirect]
 * Sales
 * Research and development
 * Legal department
 * Transportation
-
+* Purchases
