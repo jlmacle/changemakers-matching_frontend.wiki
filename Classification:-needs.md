@@ -19,3 +19,4 @@ In progress: needs classification
    - Social networks
    - ...
 * Research and development
+* Sales
