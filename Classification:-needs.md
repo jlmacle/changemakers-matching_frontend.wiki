@@ -7,6 +7,23 @@ Increase in Inkscape knowledge by producing a tutorial.
 
 
 In progress: needs classification
+
+1. Help to individuals
+2. Help to NGOs
+
+<u>Help to individuals</u>:
+* Administration
+* Communication
+* Training
+* Indoor maintenance
+* Outdoor maintenance
+* Gardening
+* Transportation
+* Purchases
+* Legal
+
+
+<u>Help to NGOs</u>: 
 * Administration
    - Human resources
    - Payroll  
@@ -22,6 +39,7 @@ In progress: needs classification
 * Outdoor maintenance and production
    - Lawn care
    - Flower care
+   - Animal care
    - Fruit and vegetable production
    - Outdoor cleaning
 * Sales
@@ -29,4 +47,4 @@ In progress: needs classification
 * Legal department
 * Transportation
 * Purchases
-* Animal care
+
