@@ -11,7 +11,7 @@ In progress: needs classification
 1. Help to individuals
 2. Help to NGOs
 
-<u>Help to individuals</u>:
+<u>1. Help to individuals</u>:
 * Administration
 * Communication
 * Indoor maintenance
@@ -24,7 +24,7 @@ In progress: needs classification
 * Legal
 
 
-<u>Help to NGOs</u>: 
+<u>2. Help to NGOs</u>: 
 * Administration
    - Human resources
    - Payroll  
