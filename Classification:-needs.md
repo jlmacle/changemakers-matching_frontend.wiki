@@ -10,14 +10,14 @@ In progress: needs classification
 * Administration
    - Human resources
    - Payroll  
-* Maintenance
-   - Office cleaning
-   - IT support
-   - ...
 * Communication
    - Social networks
    - ...
 * Training [Direct/Indirect]
+* Indoor Maintenance
+   - Office cleaning
+   - IT support
+   - ...
 * Outdoor maintenance and production
    - Lawn care
    - Flower care
