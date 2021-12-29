@@ -3,7 +3,7 @@
 Example of help offered:
 Increase in Inkscape knowledge by producing a tutorial.
 
-* Training [Indirect]: [Inkscape; level: beginner]
+* Training, Resource-based: [Inkscape; level: beginner]
 
 
 In progress: needs classification
