@@ -29,3 +29,4 @@ In progress: needs classification
 * Legal department
 * Transportation
 * Purchases
+* Animal care
