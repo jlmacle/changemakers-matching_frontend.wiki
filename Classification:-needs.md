@@ -32,10 +32,6 @@ In progress: needs classification
    - Social networks
    - Website
    - ...
-* Training 
-  - Presential
-  - Online
-  - Resource-based
 * Indoor maintenance
    - Office cleaning
    - IT support
@@ -46,9 +42,14 @@ In progress: needs classification
    - Animal care
    - Fruit and vegetable production
    - Outdoor cleaning
+* Training 
+  - Presential
+  - Online
+  - Resource-based
+* Purchases
 * Sales
 * Research and development
 * Legal department
 * Transportation
-* Purchases
+
 
