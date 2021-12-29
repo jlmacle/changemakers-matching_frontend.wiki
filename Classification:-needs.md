@@ -13,12 +13,15 @@ In progress: needs classification
 * Maintenance
    - Office cleaning
    - IT support
-   - Gardening
    - ...
 * Communication
    - Social networks
    - ...
 * Training [Direct/Indirect]
+* Outdoor maintenance
+   - Lawn care
+   - Flower care
+   - Gardening
 * Sales
 * Research and development
 * Legal department
