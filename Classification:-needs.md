@@ -18,6 +18,7 @@ In progress: needs classification
 * Indoor maintenance
 * Outdoor maintenance
 * Gardening
+* Animal care
 * Transportation
 * Purchases
 * Legal
