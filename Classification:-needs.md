@@ -10,6 +10,7 @@ In progress: needs classification
    - Human resources
    - Payroll
    - Training
+   - Purchases
    - ... 
 * Maintenance
    - Office cleaning
