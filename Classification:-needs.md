@@ -23,7 +23,7 @@ In progress: needs classification
    - Lawn care
    - Flower care
    - Fruit and vegetable production
-   - Cleaning
+   - Outdoor cleaning
 * Sales
 * Research and development
 * Legal department
