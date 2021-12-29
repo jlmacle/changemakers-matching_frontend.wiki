@@ -33,8 +33,9 @@ In progress: needs classification
    - Website
    - ...
 * Training 
-  - Direct
-  - Indirect
+  - Presential
+  - Online
+  - Resource-based
 * Indoor maintenance
    - Office cleaning
    - IT support
