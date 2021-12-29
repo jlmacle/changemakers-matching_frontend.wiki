@@ -12,6 +12,7 @@ In progress: needs classification
    - Payroll  
 * Communication
    - Social networks
+   - Website
    - ...
 * Training [Direct/Indirect]
 * Indoor maintenance
