@@ -21,7 +21,7 @@ In progress: needs classification
 * Outdoor maintenance and production
    - Lawn care
    - Flower care
-   - Gardening
+   - Fruit and vegetable production
    - Cleaning
 * Sales
 * Research and development
