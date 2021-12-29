@@ -18,7 +18,7 @@ In progress: needs classification
    - Social networks
    - ...
 * Training [Direct/Indirect]
-* Outdoor maintenance
+* Outdoor maintenance and production
    - Lawn care
    - Flower care
    - Gardening
