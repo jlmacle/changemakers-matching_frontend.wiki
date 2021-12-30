@@ -1,12 +1,6 @@
 *** Draft ***
 
-Example of help offered:
-Increase in Inkscape knowledge by producing a tutorial.
-
-* Training, Resource-based, Beginner_level: Inkscape
-
-
-In progress: needs classification
+**<u>Needs classification</u>**:
 
 1. Help to individuals
 2. Help to NGOs
@@ -58,3 +52,7 @@ In progress: needs classification
 * Transportation
 
 
+Example of help offered:
+Increase in Inkscape knowledge by producing a tutorial.
+
+* Help_to_individual, Training, Resource-based, Beginner_level: Inkscape
