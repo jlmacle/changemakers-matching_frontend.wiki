@@ -18,7 +18,7 @@ In progress: needs classification
 * Outdoor maintenance
 * Gardening
 * Animal care
-* Training
+* Training [ Beginner, Intermediate, Advanced ]
 * Purchases
 * Transportation
 * Legal
@@ -42,7 +42,7 @@ In progress: needs classification
    - Animal care
    - Fruit and vegetable production
    - Outdoor cleaning
-* Training 
+* Training [ Beginner, Intermediate, Advanced ]
   - Presential
   - Online
   - Resource-based
