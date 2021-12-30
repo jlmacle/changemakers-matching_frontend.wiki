@@ -46,6 +46,7 @@ In progress: needs classification
   - Presential
   - Online
   - Resource-based
+  - Relational_type_indifferent
 * Purchases
 * Sales
 * Research and development
