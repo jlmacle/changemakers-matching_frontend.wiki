@@ -6,7 +6,7 @@ As a project owner, I would like to:
 
 As a project contributor, I would like to:
 * Define the languages I can communicate in
-* Define the communication styles (direct, indirect) and support (writing [off-line, on-line], video [off-line, on-line],...) <br>
+* Define the communication styles (direct, indirect) and support (writing [ off-line, on-line ], video [ off-line, on-line ], ...) <br>
   I prefer
 * Define the project needs I can help answer
 * Search projects by SDG Goal
