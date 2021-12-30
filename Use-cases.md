@@ -9,6 +9,6 @@ As a project contributor, I would like to:
 * Define the communication styles (direct, indirect) and support (writing [off-line, on-line], video [off-line, on-line],...) I prefer
 * Define the project needs I can help answer
 * Search projects by SDG Goal
-* Refine projects by communication style, support, languages spoken 
+* Refine projects by communication style, [communication channels](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-channels), languages spoken 
 * Candidate to help answer a project need.
 
