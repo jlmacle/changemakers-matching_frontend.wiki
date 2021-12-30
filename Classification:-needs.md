@@ -19,6 +19,10 @@ In progress: needs classification
 * Gardening
 * Animal care
 * Training [ Beginner, Intermediate, Advanced ]
+   - Presential
+   - Online
+   - Resource-based {tutorial for example}
+   - Relational_type_indifferent
 * Purchases
 * Transportation
 * Legal
