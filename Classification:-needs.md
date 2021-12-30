@@ -45,7 +45,7 @@ In progress: needs classification
 * Training [ Beginner, Intermediate, Advanced ]
   - Presential
   - Online
-  - Resource-based
+  - Resource-based {tutorial for example}
   - Relational_type_indifferent
 * Purchases
 * Sales
