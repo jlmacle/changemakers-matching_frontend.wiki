@@ -6,6 +6,7 @@ As a project owner, I would like to:
 * Delete my project profile
 * Define [needs ](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-needs) for my project
 * Edit existing needs
+* Delete needs to be met
 * Have a dashboard of needs to meet, met or being met.
 
 As a project contributor, I would like to:
