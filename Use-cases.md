@@ -1,6 +1,7 @@
 *** Draft ***
 
 As a project owner, I would like to:
+* Declare a high-contrast display need [ pop-up ]
 * Add my project to the projects list
 * Edit my project profile information
 * Delete my project profile
