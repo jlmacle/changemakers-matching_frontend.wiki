@@ -4,7 +4,9 @@ As a project owner, I would like to:
 * Add my project to the projects list
 * Edit my project profile information
 * Delete my project profile
-* Define [needs ](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-needs)for my project
+* Define [needs ](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-needs) for my project
+* Edit existing needs
+* Have a dashboard of needs to meet, met or being met.
 
 As a project contributor, I would like to:
 * Define the languages I can communicate in
