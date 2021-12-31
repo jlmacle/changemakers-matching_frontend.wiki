@@ -2,6 +2,8 @@
 
 As a project owner, I would like to:
 * Add my project to the projects list
+* Edit my project profile information
+* Delete my project profile
 * Define [needs ](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-needs)for my project
 
 As a project contributor, I would like to:
