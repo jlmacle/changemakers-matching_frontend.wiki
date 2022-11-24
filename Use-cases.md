@@ -1,7 +1,6 @@
 *** Draft ***
 
 As a project owner, I would like to:
-* Declare a high-contrast display need [ pop-up ]
 * Add my project to the projects list
 * Edit my project profile information
 * Delete my project profile
@@ -9,6 +8,7 @@ As a project owner, I would like to:
 * Edit existing needs
 * Delete needs to be met
 * Have a dashboard of needs to meet, met or being met.
+* Define the communication styles (direct, indirect) and support (writing [ off-line, on-line ], video [ off-line, on-line ], ...) that I prefer
 
 As a project contributor, I would like to:
 * Define the languages I can communicate in
