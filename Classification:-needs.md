@@ -10,7 +10,6 @@
 * Communication
 * Indoor maintenance
 * Outdoor maintenance and production
-* Animal care
 * Knowledge transfer [ Beginner, Intermediate, Advanced ]
    - Prefered options for the knowledge transfer
       * [writing options, voice options, voice+image options](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)
@@ -39,13 +38,15 @@
    - Outdoor cleaning
 * Knowledge transfer
 * Purchases
+* Transportation
+* Legal 
 * Sales
 * Research and development
-* Legal department
-* Transportation
+
+
 
 
 Example of help offered:
 Increase in Inkscape knowledge by producing a tutorial.
 
-* Help to individual, Knowledge transfer, Resource-based, Beginner level: Inkscape
+* Help to individual, Knowledge transfer, writing option:document, Beginner level: Inkscape
