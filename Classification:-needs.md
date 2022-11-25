@@ -9,8 +9,7 @@
 * Administration
 * Communication
 * Indoor maintenance
-* Outdoor maintenance
-* Gardening
+* Outdoor maintenance and production
 * Animal care
 * Knowledge transfer [ Beginner, Intermediate, Advanced ]
    - Type of communication
