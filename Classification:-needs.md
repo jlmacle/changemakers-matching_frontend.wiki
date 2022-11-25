@@ -14,8 +14,8 @@
 * Animal care
 * Knowledge transfer [ Beginner, Intermediate, Advanced ]
    - Type of communication
-      * Direct communication [voice, voice+image ]
-      * Indirect communication [todo]
+      * Direct communication [ writing, voice, voice+image ]
+      * Indirect communication [online[email,...], offline[Resource-based {tutorial for example},...]
       * Indifferent to the type of communication
 * Purchases
 * Transportation
