@@ -51,4 +51,4 @@
 Example of help offered:
 Increase in Inkscape knowledge by producing a tutorial.
 
-* Help_to_individual, Knowledge transfer, Resource-based, Beginner_level: Inkscape
+* Help to individual, Knowledge transfer, Resource-based, Beginner level: Inkscape
