@@ -1,6 +1,6 @@
 Types of goals based on the [Sustainable Development Goals](https://www.un.org/sustainabledevelopment/) classification.
 
-Examples:
+<u>Examples</u>:
 * SDG  5 - Gender equality - Ending female genital mutilations
 * SDG 13 - Climate action  - ...
 * SDG 15 - Life on land    - Animal Well-Being
