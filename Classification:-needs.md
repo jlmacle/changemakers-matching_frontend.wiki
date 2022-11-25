@@ -15,7 +15,7 @@
 * Knowledge transfer [ Beginner, Intermediate, Advanced ]
    - Type of communication
       * Direct communication [ writing, voice, voice+image ]
-      * Indirect communication [<todo>]
+      * Indirect communication [-todo-]
       * Indifferent to the type of communication
 * Purchases
 * Transportation
