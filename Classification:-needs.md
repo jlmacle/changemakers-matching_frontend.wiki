@@ -12,7 +12,7 @@
 * Outdoor maintenance and production
 * Animal care
 * Knowledge transfer [ Beginner, Intermediate, Advanced ]
-   - Prefered option for the knowledge transfer
+   - Prefered options for the knowledge transfer
       * [writing options, voice options, voice+image options](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)
 * Purchases
 * Transportation
