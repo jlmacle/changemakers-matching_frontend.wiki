@@ -1,4 +1,4 @@
-*** Drafts ***
+*** Draft ***
 
 * Face-to-face
 * Writing [mail/email]
