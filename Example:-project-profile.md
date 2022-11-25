@@ -4,7 +4,7 @@
 
 Project name: **Ending Female Genital Mutilations**
 
-* Mission statement: To contribute to ending female genital mutilations throughout the world.
+* Mission statement: To contribute to ending female genital mutilations worldwide.
 * Location: USA
 * Communication languages: [ English ]
 * [SDG Goals](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-SDG-goals): [ SDG 5, Gender Equality [Ending female genital mutilations] ]
