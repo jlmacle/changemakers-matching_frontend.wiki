@@ -40,8 +40,7 @@
    - Animal care
    - Fruit and vegetable production
    - Outdoor cleaning
-* Knowledge transfer[ Beginner, Intermediate, Advanced ]
-  - Type of communication
+* Knowledge transfer
 * Purchases
 * Sales
 * Research and development
@@ -52,4 +51,4 @@
 Example of help offered:
 Increase in Inkscape knowledge by producing a tutorial.
 
-* Help_to_individual, Training, Resource-based, Beginner_level: Inkscape
+* Help_to_individual, Knowledge transfer, Resource-based, Beginner_level: Inkscape
