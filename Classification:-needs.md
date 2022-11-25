@@ -41,10 +41,7 @@
    - Fruit and vegetable production
    - Outdoor cleaning
 * Knowledge transfer[ Beginner, Intermediate, Advanced ]
-  - Face-to-face
-  - Online
-  - Resource-based {tutorial for example}
-  - Relational_type_indifferent
+  - Type of communication
 * Purchases
 * Sales
 * Research and development
