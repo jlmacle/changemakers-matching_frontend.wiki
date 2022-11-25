@@ -12,11 +12,11 @@
 * Outdoor maintenance
 * Gardening
 * Animal care
-* Training [ Beginner, Intermediate, Advanced ]
-   - Presential
-   - Online
-   - Resource-based {tutorial for example}
-   - Relational_type_indifferent
+* Knowledge transfer [ Beginner, Intermediate, Advanced ]
+   - Type of communication
+   - Direct communication [voice, voice+image ]
+   - Indirect communication [online[chat], offline[Resource-based {tutorial for example}]
+   - Indifferent to the type of communication
 * Purchases
 * Transportation
 * Legal
@@ -40,8 +40,8 @@
    - Animal care
    - Fruit and vegetable production
    - Outdoor cleaning
-* Training [ Beginner, Intermediate, Advanced ]
-  - Presential
+* Knowledge transfer[ Beginner, Intermediate, Advanced ]
+  - Face-to-face
   - Online
   - Resource-based {tutorial for example}
   - Relational_type_indifferent
