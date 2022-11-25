@@ -1,6 +1,6 @@
 *** Draft ***
 
-Example:
+<u>Example</u>:
 
 * First name, Last name
 * Communication languages: English, French
