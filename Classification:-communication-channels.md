@@ -6,7 +6,7 @@
 * indifferent to the communication style
 
 <u>Communication options:</u>
-*  writing options: chat, email, mail, other
+*  writing options: chat, document, email, mail, other
 *  voice options: phone, other
 *  voice+image options: face-to-face, video, other
 
