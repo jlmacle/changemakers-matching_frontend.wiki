@@ -1,3 +1,13 @@
 *** Draft ***
 
--todo-
+<u>Communication styles:</u>
+* direct, 
+* indirect, 
+* indifferent to the communication style
+
+<u>Communication options:</u>
+*  writing options: chat, email, mail, other
+*  voice options: phone, other
+*  voice+image options: face-to-face, video, other
+
+if 'other', preference to submit to website administration.
