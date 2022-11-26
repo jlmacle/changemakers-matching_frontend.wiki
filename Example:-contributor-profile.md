@@ -10,5 +10,5 @@
    - [ Knowledge transfer, communication options:[document], beginner level ]: Inkscape
    - Remarks: unspecified
 * [Available communication channels](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-channels):  -todo-
-* Remarks: [ Prefered communication option: [writing:email] ]
+* Remarks: [ Prefered communication options: [document, email, visio] ]
 * Link to portfolio
