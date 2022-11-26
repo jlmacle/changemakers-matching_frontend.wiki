@@ -9,6 +9,6 @@
 * Help offered matching a [project need](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-project-need):
    - [ Knowledge transfer, communication options:[document], beginner level ]: Inkscape
    - Remarks: unspecified
-* [Available communication channels](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-channels): email, visio
+* [Available communication channels](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication): email, visio
 * Remarks: [ Prefered communication options: [document, email, visio] ]
 * Link to portfolio
