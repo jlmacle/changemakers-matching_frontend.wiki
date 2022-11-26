@@ -15,7 +15,6 @@ As a project owner, I would like to be able to:
 
 As a project contributor, I would like to be able to:
 * Define the languages I can communicate in
-* Define the communication options that I prefer
 * Define the type of needs I can help answer
 * Search projects by SDG Goal
 * Find the projects in need of my skills
