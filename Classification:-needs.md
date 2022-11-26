@@ -8,7 +8,7 @@
 * Communication
    - Graphic art
    - Social networks
-   - Website [technologies]
+   - Website [technology list]
    - Other
 * Indoor maintenance
    - Office cleaning
