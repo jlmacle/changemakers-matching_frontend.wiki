@@ -6,8 +6,9 @@
 * Communication languages: English, French
 * Types of [SDG goals](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-SDG-goals) the contributor would like to support
    - SDG 5, Gender equality, Ending female genital mutilation
-* Help offered matching a [project need](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-project-need):
+* Help offered :
    - [Website, Spring, intermediate level ]
+      * Remarks: unspecified
    - [Website, Angular, intermediate level ]
-   - Remarks: unspecified
+      * Remarks: unspecified
 * Link to portfolio
