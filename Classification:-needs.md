@@ -4,23 +4,24 @@
 * Administration
    - Human resources
    - Accounting
-   - ...
+   - Other
 * Communication
    - Social networks
    - Website
-   - ...
+   - Other
 * Indoor maintenance
    - Office cleaning
    - IT support
-   - ...
+   - Other
 * Outdoor maintenance and production
    - Lawn care
    - Flower care
    - Animal care
    - Fruit and vegetable production
    - Outdoor cleaning
-   - ....
-* Knowledge transfer
+   - Other
+* Knowledge transfer [ beginner, intermediate, advanced ]
+   - Prefered communication options [[writing options, voice options, voice+image options](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)] 
 * Purchases
 * Transportation
 * Legal 
