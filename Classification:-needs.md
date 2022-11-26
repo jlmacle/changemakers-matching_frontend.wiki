@@ -6,6 +6,7 @@
    - Accounting
    - Other
 * Communication
+   - Graphic art
    - Social networks
    - Website
    - Other
