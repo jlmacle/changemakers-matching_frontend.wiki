@@ -18,6 +18,6 @@ As a project contributor, I would like to be able to:
 * Define the type of needs I can help answer
 * Search projects by [types of projects](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-SDG-goals)
 * Find the projects in need of my skills
-* Refine a project search by [communication options](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication), languages spoken 
+* Refine a project search by [communication options](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication) and languages spoken 
 * Candidate to help answer a project need.
 
