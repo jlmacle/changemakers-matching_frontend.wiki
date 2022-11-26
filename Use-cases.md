@@ -1,7 +1,7 @@
 *** Draft ***
 
 As a project owner, I would like to:
-* Add my project to the projects list
+* Add my project to the project database
 * See the projects in the database, in particular the ones similar to mine
 * Edit my project profile information
 * Delete my project profile
