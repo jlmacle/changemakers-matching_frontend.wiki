@@ -22,7 +22,7 @@
    - Other
 * Knowledge transfer [ beginner, intermediate, advanced ]
    - Prefered communication options [[ writing options, voice options, voice+image options ](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)] 
-* Purchases
+* Purchasing
   - Unspecified
   - Other
 * Transportation
