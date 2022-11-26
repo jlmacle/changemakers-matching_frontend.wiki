@@ -7,7 +7,7 @@
 * Types of [SDG goals](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-SDG-goals) the contributor would like to support
    - SDG 5, Gender equality [Ending female genital mutilation]
 * Help offered matching a [project need](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-project-need):
-   - [ Knowledge transfer, communication options:[document], Beginner level ]: Inkscape
+   - [ Knowledge transfer, communication options:[document], beginner level ]: Inkscape
    - Remarks: unspecified
 * [Available communication channels](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-channels):  -todo-
 * Remarks: [ Prefered communication option: [writing:email] ]
