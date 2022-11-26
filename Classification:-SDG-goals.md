@@ -1,4 +1,4 @@
-Types of goals based on the [Sustainable Development Goals](https://www.un.org/sustainabledevelopment/) classification.
+Types of projects based on the [Sustainable Development Goals](https://www.un.org/sustainabledevelopment/) classification.
 
 <u>Examples</u>:
 * SDG  5 - Gender equality - Ending female genital mutilations
