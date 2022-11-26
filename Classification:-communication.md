@@ -3,7 +3,7 @@
 <u>Communication styles:</u>
 * direct, 
 * indirect, 
-* indifferent to the communication style
+* mixed communication style
 
 <u>Communication options:</u>
 *  writing options: chat, document, email, mail, other
