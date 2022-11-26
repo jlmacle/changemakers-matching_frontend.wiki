@@ -1,24 +1,6 @@
 *** Draft ***
 
 **<u>Needs classification</u>**:
-
-1. Help to individuals
-2. Help to NGOs
-
-<u>1. Help to individuals</u>:
-* Administration
-* Communication
-* Indoor maintenance
-* Outdoor maintenance and production
-* Knowledge transfer [ Beginner, Intermediate, Advanced ]
-   - Prefered communication options for the knowledge transfer
-      * [writing options, voice options, voice+image options](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)
-* Purchases
-* Transportation
-* Legal
-
-
-<u>2. Help to NGOs</u>: 
 * Administration
    - Human resources
    - Accounting
