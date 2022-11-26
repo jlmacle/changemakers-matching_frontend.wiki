@@ -23,15 +23,21 @@
 * Knowledge transfer [ beginner, intermediate, advanced ]
    - Prefered communication options [[writing options, voice options, voice+image options](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)] 
 * Purchases
+  - Unspecified
+  - Other
 * Transportation
+  - Unspecified
+  - Other
 * Legal 
+  - Unspecified
+  - Other
 * Sales
+  - Unspecified
+  - Other
 * Research and development
+  - Unspecified
+  - Other
 
-
-
-
-Example of help offered:
-Increase in Inkscape knowledge by producing a tutorial.
-
-* Help to individual, Knowledge transfer, writing option:document, Beginner level: Inkscape
+<u>Example of help offered:</u>
+* Increase in Inkscape knowledge by producing a tutorial:<br>
+Help to individual, Knowledge transfer, writing option:document, Beginner level: Inkscape
