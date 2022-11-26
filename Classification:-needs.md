@@ -37,6 +37,7 @@
    - Animal care
    - Fruit and vegetable production
    - Outdoor cleaning
+   - ....
 * Knowledge transfer
 * Purchases
 * Transportation
