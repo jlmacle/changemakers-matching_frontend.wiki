@@ -11,4 +11,5 @@
       * Remarks: _-description of main area of expertise-_
    - [Website, Angular, intermediate level ]
       * Remarks: _-description of main area of expertise-_
+* Link to professional profile
 * Link to portfolio
