@@ -9,7 +9,7 @@ As a project owner, I would like to:
 * Delete needs to be met
 * Have a dashboard of needs to meet, met or being met.
 * Define the languages in which I prefer to communicate
-* Define the communication styles (direct, indirect) and support (writing [ off-line, on-line ], video [ off-line, on-line ], ...) that I prefer
+* Define the communication options that I prefer
 
 As a project contributor, I would like to:
 * Define the languages I can communicate in
