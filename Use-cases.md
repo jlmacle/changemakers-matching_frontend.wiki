@@ -3,6 +3,7 @@
 As a project owner, I would like to:
 * Add my project to the project database
 * See the projects in the database, in particular the ones similar to mine
+* Easily contact the owner of another project
 * Edit my project profile information
 * Delete my project profile
 * Define [needs ](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-needs) for my project
