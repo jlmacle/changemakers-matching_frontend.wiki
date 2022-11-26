@@ -19,6 +19,6 @@ As a project contributor, I would like to:
 * Define the type of needs I can help answer
 * Search projects by SDG Goal
 * Find the projects in need of my skills
-* Refine projects by communication style, [communication channels](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication), languages spoken 
+* Refine projects by [communication options](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication), languages spoken 
 * Candidate to help answer a project need.
 
