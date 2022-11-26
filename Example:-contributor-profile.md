@@ -10,6 +10,4 @@
    - [Website, Spring, intermediate level ]
    - [Website, Angular, intermediate level ]
    - Remarks: unspecified
-* [Available communication options](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication): chat, email, visio
-* Remarks: [ Preferred communication options: [chat, email, visio] ]
 * Link to portfolio
