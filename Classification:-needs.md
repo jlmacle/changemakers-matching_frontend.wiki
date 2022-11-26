@@ -40,4 +40,4 @@
 
 <u>Example of help offered:</u>
 * Increase in Inkscape knowledge by producing a tutorial:<br>
-Help to individual, Knowledge transfer, writing option:document, Beginner level: Inkscape
+[ Help to individual, Knowledge transfer, writing option:document, Beginner level ]: Inkscape
