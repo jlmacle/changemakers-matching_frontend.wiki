@@ -8,7 +8,7 @@
    - SDG 5, Gender equality, Ending female genital mutilation
 * Help offered :
    - [Website, Spring, intermediate level ]
-      * Remarks: unspecified
+      * Remarks: description of main area of expertise
    - [Website, Angular, intermediate level ]
-      * Remarks: unspecified
+      * Remarks: description of main area of expertise
 * Link to portfolio
