@@ -21,7 +21,7 @@
 <u>2. Help to NGOs</u>: 
 * Administration
    - Human resources
-   - Payroll  
+   - Accounting
 * Communication
    - Social networks
    - Website
