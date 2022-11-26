@@ -9,5 +9,6 @@
 *  writing options: chat, document, email, mail, other
 *  voice options: phone, other
 *  voice+image options: face-to-face, video, visio, other
+*  as needed
 
 if 'other', preference to submit to website administration.
