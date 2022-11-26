@@ -11,7 +11,7 @@
 * Indoor maintenance
 * Outdoor maintenance and production
 * Knowledge transfer [ Beginner, Intermediate, Advanced ]
-   - Prefered options for the knowledge transfer
+   - Prefered communication options for the knowledge transfer
       * [writing options, voice options, voice+image options](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)
 * Purchases
 * Transportation
