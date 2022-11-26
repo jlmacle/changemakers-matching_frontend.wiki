@@ -1,6 +1,6 @@
 *** Draft ***
 
-As a project owner, I would like to:
+As a project owner, I would like to be able to:
 * Add my project to the project database
 * See the projects in the database, in particular the ones similar to mine
 * Easily contact the owner of another project
@@ -13,7 +13,7 @@ As a project owner, I would like to:
 * Define the languages in which I prefer to communicate
 * Define the communication options that I prefer
 
-As a project contributor, I would like to:
+As a project contributor, I would like to be able to:
 * Define the languages I can communicate in
 * Define the communication options that I prefer
 * Define the type of needs I can help answer
