@@ -16,7 +16,7 @@ As a project owner, I would like to:
 As a project contributor, I would like to:
 * Define the languages I can communicate in
 * Define the communication options that I prefer
-* Define the project needs I can help answer
+* Define the type of needs I can help answer
 * Search projects by SDG Goal
 * Refine projects by communication style, [communication channels](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-channels), languages spoken 
 * Candidate to help answer a project need.
