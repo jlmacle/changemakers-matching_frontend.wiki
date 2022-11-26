@@ -21,7 +21,7 @@
    - Outdoor cleaning
    - Other
 * Knowledge transfer [ beginner, intermediate, advanced ]
-   - Prefered communication options [[writing options, voice options, voice+image options](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)] 
+   - Prefered communication options [[ writing options, voice options, voice+image options ](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-communication-channels)] 
 * Purchases
   - Unspecified
   - Other
