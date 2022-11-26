@@ -18,6 +18,6 @@ As a project contributor, I would like to:
 * Define the communication options that I prefer
 * Define the type of needs I can help answer
 * Search projects by SDG Goal
-* Refine projects by communication style, [communication channels](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication-channels), languages spoken 
+* Refine projects by communication style, [communication channels](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication), languages spoken 
 * Candidate to help answer a project need.
 
