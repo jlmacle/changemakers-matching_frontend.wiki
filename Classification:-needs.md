@@ -22,6 +22,7 @@
 * Administration
    - Human resources
    - Accounting
+   - ...
 * Communication
    - Social networks
    - Website
