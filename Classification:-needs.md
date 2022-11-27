@@ -38,3 +38,5 @@
 * Research and development
   - Unspecified
   - Other
+
+if 'other', need description to submit to website administration.
