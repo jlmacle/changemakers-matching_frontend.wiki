@@ -1,6 +1,6 @@
 *** Draft ***
 
-As a project owner, I would like to be able to:
+As a project representative, I would like to be able to:
 * Add my project to the project database
 * See the projects in the database, in particular the ones similar to mine
 * Easily contact the owner of another project
