@@ -2,16 +2,25 @@
 
 As a project representative, I would like to be able to:
 * Add my project to the project database
-* See the projects in the database, in particular the ones similar to mine
-* Easily contact the owner of another project
+* See the projects in the database, in particular, the ones similar to mine
+* Easily contact the representative of another project
 * Edit my project profile information
 * Delete my project profile
 * Define [needs ](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-needs) for my project
 * Edit existing needs
 * Delete needs
-* Have a dashboard of needs to meet, met or being met.
+* Have a dashboard of needs to meet, met or being met
 * Define the languages in which I prefer to communicate
 * Define the communication options that I prefer
+* I would like to know if some projects have the same goals as mine, 
+  and if some exist, I would like to see if their needs have commonalities with mine.
+  I would like the results pre-filtered, 
+  displaying the projects belonging to the same geographical area as mine.
+  I would like to expand the search 
+  to projects having some goals in common with my project.
+  If the project representatives agreed to be reachable by email, 
+  I would also like to be able to send a group message to some or all of them.
+	
 
 As a project contributor, I would like to be able to:
 * Define the languages I can communicate in
