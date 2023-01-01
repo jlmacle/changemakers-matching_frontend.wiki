@@ -12,14 +12,14 @@ As a project representative, I would like to be able to:
 * Have a dashboard of needs to meet, met or being met
 * Define the languages in which I prefer to communicate
 * Define the communication options that I prefer
-* I would like to know if some projects have the same goals as mine, 
-  and if some exist, I would like to see if their needs have commonalities with mine.
-  I would like the results pre-filtered, 
-  displaying the projects belonging to the same geographical area as mine.
-  I would like to expand the search 
-  to projects having some goals in common with my project.
-  If the project representatives agreed to be reachable by email, 
-  I would also like to be able to send a group message to some or all of them.
+* I would like to know if some projects have the same goals as mine, <br>
+  and if some exist, I would like to see if their needs have commonalities with mine.<br>
+  I would like the results pre-filtered, <br>
+  displaying the projects belonging to the same geographical area as mine.<br>
+  I would like to expand the search <br>
+  to projects having some goals in common with my project.<br>
+  If the project representatives agreed to be reachable by email, <br>
+  I would also like to be able to send a group message to some or all of them.<br>
 	
 
 As a project contributor, I would like to be able to:
