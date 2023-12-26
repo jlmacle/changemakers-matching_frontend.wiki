@@ -1,4 +1,4 @@
-Welcome to the Changemakers Matchmaking wiki, <br>
+Welcome to the Changemakers Matching wiki, <br>
 the place to locate the design work in progress!
 
 For a given [project profile](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Example:-project-profile), <br>
