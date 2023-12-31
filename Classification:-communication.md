@@ -12,7 +12,7 @@
 
 if 'not-in-the-list,' preference to submit to website administration.
 
-[A comments space to communicate on cases not taken into account.]
+[A "comments" space to communicate on cases not taken into account.]
 
 [File types to exchange, potentially to communicate in the "comments" section.]
 
