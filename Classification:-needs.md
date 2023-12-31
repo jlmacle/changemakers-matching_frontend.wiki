@@ -40,3 +40,5 @@
   - Other
 
 if 'other', need description to submit to website administration.
+
+[A "comments" space to communicate on cases not taken into account.]
