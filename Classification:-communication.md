@@ -6,9 +6,11 @@
 * mixed communication style
 
 <u>Communication options:</u>
-*  writing options: chat, file [file extension], email, mail, other
-*  voice options: phone, other
-*  voice+image options: face-to-face, video, visio, other
+*  writing options: email, messaging apps, mail, not-in-the-list
+*  voice options: phone, not-in-the-list
+*  voice+image options: face-to-face, visio, not-in-the-list
 
-if 'other', preference to submit to website administration.
+if 'not-in-the-list,' preference to submit to website administration.
+
+[a comments space to communicate on cases not taken into account.]
 
