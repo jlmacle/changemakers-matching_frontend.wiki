@@ -14,3 +14,5 @@ if 'not-in-the-list,' preference to submit to website administration.
 
 [a comments space to communicate on cases not taken into account.]
 
+[File types to exchange [file extensions] potentially to communicate in the "comments" section.]
+
