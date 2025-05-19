@@ -7,8 +7,8 @@ As a project representative, I would like to be able to:
 * Edit my project profile information
 * Delete my project profile
 * Define [needs ](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-needs) for my project
-* Edit existing needs
-* Delete needs
+* Edit expressed needs
+* Delete expressed needs
 * Have a dashboard of needs to meet, met or being met
 * Define the languages in which I prefer to communicate
 * Define the communication options that I prefer
