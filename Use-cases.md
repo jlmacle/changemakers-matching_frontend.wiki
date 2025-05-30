@@ -18,7 +18,7 @@
 * Volunteer-6.Application performance
 
 
-<to be re-written>
+To be re-written:
 As a project representative, I would like to be able to:
 * Add my project to the project database
 * See the projects in the database, in particular, the ones similar to mine
