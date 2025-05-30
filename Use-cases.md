@@ -48,4 +48,4 @@ As a project contributor, I would like to be able to:
 * Find the projects in need of my skills
 * Refine a project search by [types of projects](https://github.com/jlmacle/changemakers-matchmaking_front-end/wiki/Classification:-SDG-goals), [communication options](https://github.com/jlmacle/ChangeMakersMatchMaking/wiki/Classification:-communication) and languages spoken 
 * Candidate to help answer a project need.
-* Be able to receive a certificate mentioning the duration of my support, the skills used and mentioning the positive outcomes of the collaboration.
+* Be able to receive a certificate mentioning the duration of my support, the skills used <br>and mentioning the positive outcomes of the collaboration.
